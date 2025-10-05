@@ -1,0 +1,79 @@
+<%layout("./layout/boilerplate.ejs") -%>
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        #calendar {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Change all text to black */
+        .fc,
+        .fc .fc-toolbar-title,
+        .fc th,
+        .fc td {
+            color: black;
+        }
+        .fc-col-header-cell-cushion {
+    color: black !important;  /* changes the text color */
+    font-weight: bold;        /* optional: make it bold */
+}
+
+
+        /* Remove blue links from day numbers */
+        .fc-daygrid-day-number {
+            color: black;
+        }
+
+        /* Style events */
+        .fc-event {
+            background-color: #FFDD57;
+            /* your desired color */
+            color: black !important;
+            border: 1px solid #FFA500;
+            padding: 5px;
+            font-size: 14px;
+            border-radius: 5px;
+        }
+
+        /* Remove header buttons if you want */
+        .fc-toolbar {
+            display: none;
+        }
+    </style>
+    </head>
+
+    <body>
+        <h2 style="text-align:center;" class="mt-5">Passenger Travel Calendar</h2>
+        <div id="calendar">
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                let calendarEl = document.getElementById("calendar");
+
+                let calendar = new FullCalendar.Calendar(calendarEl, {
+                    initialView: "dayGridMonth",
+                    events: "/events",  // fetch from backend route
+                    displayEventTime: false,  // hide the time if not needed
+                    eventClick: function (info) {
+                        let passengerId = info.event.extendedProps.passengerId;
+                        if (passengerId) {
+                            // Redirect to show route
+                            window.location.href =`/passengers/${passengerId}/show`;
+                        }
+                    },
+                     dayMaxEvents: true
+                   
+                    // show all events clearly
+                });
+
+                calendar.render();
+            });
+        </script>

@@ -1,0 +1,58 @@
+<%layout("./layout/boilerplate.ejs") -%>
+
+    <div class="new mt-4">
+          <p>Create, edit, and manage your trips</p>
+    </div>
+    
+    <table >
+        <thead>
+            <tr>
+                <th>Date & Time</th>
+                <th>Passenger</th>
+                <th>Route</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% for (let p of passengers) { %>
+               
+                <tr>
+                    <td>
+                        
+                         <%= p.date.toString().split(" ").splice(" ")[0] %> <br>
+                        <%= p.date.toString().split(" ").splice(1,3).join("-") %> <br>
+                        <%= p.date.toString().split(" ")[4] %>
+                    </td>
+                    <td>
+                        <%= p.name %> <br>
+                        <%= p.phoneNo %>
+                    </td>
+                    <td>
+                        From: <%= p.startLocation %> <br>
+                        To: <%= p.destination %>
+                    </td>
+                   
+                    <td class="actions">
+
+                       <div class="action-btn ">
+                        <form action="http://localhost:8080/passengers/<%=p._id%>/show">
+                            <button title="View in detail">📋</button>
+                        </form>
+                         <form action="http://localhost:8080/passengers/<%=p._id%>/edit">
+                            <button class="edit-btn" title="Edit" >✎</button>
+                        </form>
+                        <form action="http://localhost:8080/passengers/<%=p._id%>?_method=DELETE" method="POST">
+                            <button class="delete-btn" title="Delete">🗑️</button>
+                        </form>
+                       </div>
+                        
+                    </td>
+                </tr>
+                
+            <% } %>
+            </button>
+        </tbody>
+    </table>
+    <script src="/js/delete.js">
+
+    </script>
