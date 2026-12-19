@@ -105,8 +105,69 @@ Add screenshots of the following pages after running the application:
 ## View Passenger
 <img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/b335b57f-4943-41d8-8055-6a2144c65a99" />
 
+## 6. Instructions to Run the Application
 
-## 6. AI-Assisted Development Experience
+### Prerequisites
+- Node.js and npm
+- MongoDB
+- Git
+- Visual Studio Code
+
+### Step 1: Clone the Repository
+
+    git clone https://github.com/payal-kadam/Trip-Management-System.git
+
+    cd Trip-Management-System
+
+### Step 2: Backend Setup
+
+    cd backend
+    npm install
+
+Create a `.env` file inside the backend folder and add:
+
+    JWT_SECRET=your_jwt_secret
+    SESSION_SECRET=your_session_secret
+
+Make sure MongoDB is running locally.
+
+### Step 3: Start Backend Server
+
+    node app.js
+
+Backend runs at:
+
+    http://localhost:8080
+
+### Step 4: Frontend Setup
+
+Open a new terminal in the project root and run:
+
+    cd frontend
+    npm install
+    npm run dev
+
+Frontend runs at:
+
+    http://localhost:5173
+
+### Step 5: Access the Application
+
+1. Open http://localhost:5173 in your browser.
+2. Register a new account using the Signup page.
+3. Log in using your credentials.
+4. Access the passenger dashboard.
+5. Add, view, edit, and delete passenger records.
+6. Explore the calendar functionality.
+
+### Important Notes
+
+- Keep MongoDB running while using the application.
+- Both frontend and backend servers must be running.
+- Configure the required environment variables before starting the backend.
+- Never upload the actual `.env` file to GitHub.
+
+## 7. AI-Assisted Development Experience
 
 AI assistance was used during development to understand the project structure, identify potential issues, improve validation, and strengthen backend configuration.
 
@@ -124,7 +185,7 @@ AI assistance was used during development to understand the project structure, i
 
 The changes were independently checked by reviewing the code, testing invalid phone number input, and checking that the backend environment file was ignored by Git.
 
-## 7. Testing
+## 8. Testing
 
 The following application workflows were checked during development:
 
@@ -134,16 +195,16 @@ The following application workflows were checked during development:
 - Invalid phone number validation.
 - Environment variable configuration.
 
-## 8. Known Limitations
+## 9. Known Limitations
 
 - The application currently uses a local MongoDB connection.
 - Deployment to a cloud hosting platform is not included.
 - Environment variables must be configured before starting the backend.
 
-## 9. Repository
+## 10. Repository
 
 GitHub: https://github.com/payal-kadam/Trip-Management-System
 
-## 10. Conclusion
+## 11. Conclusion
 
 The Trip Management System demonstrates the integration of React, Node.js, Express.js, and MongoDB to build a functional web application. It provides passenger management, authentication, and calendar functionality while following a structured client-server architecture.
