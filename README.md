@@ -83,18 +83,25 @@ Add screenshots of the following pages after running the application:
 - View passenger details
 - Edit passenger page
 - Calendar page
+  
 ## Login Page
 <img width="1917" height="965" alt="image" src="https://github.com/user-attachments/assets/fe584ebd-e6c2-45d0-a447-bdfb6508940b" />
 ## SignUp Page
+
 <img width="1912" height="968" alt="image" src="https://github.com/user-attachments/assets/1b450898-8bab-4d47-8ac6-8690941e491e" />
+
 ## Home Page
 <img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/07901ca9-9885-4862-bdbb-9ffbc397d3a3" />
+
 ## Calendar View
 <img width="1917" height="960" alt="image" src="https://github.com/user-attachments/assets/4fa8b66e-6d6e-40f8-bfa3-809afbd46550" />
+
 ## Add Passenger
 <img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/b930d3f0-3d16-4dbe-a655-deed37458b31" />
+
 ## Edit Passenger
 <img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/69f95288-ffc4-4283-948e-b951ecf6c481" />
+
 ## View Passenger
 <img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/b335b57f-4943-41d8-8055-6a2144c65a99" />
 
