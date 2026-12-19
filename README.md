@@ -1,1 +1,1 @@
-# DBMS-Mini-Project
+# Trip Management System
