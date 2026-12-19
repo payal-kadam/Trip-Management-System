@@ -83,14 +83,9 @@ Add screenshots of the following pages after running the application:
 - View passenger details
 - Edit passenger page
 - Calendar page
+##Sign in Page
+<img width="1917" height="965" alt="image" src="https://github.com/user-attachments/assets/fe584ebd-e6c2-45d0-a447-bdfb6508940b" />
 
-Create a folder named `screenshots` and add your actual screenshots.
-
-Example:
-
-    ![Login Page](screenshots/login.png)
-
-    ![Dashboard](screenshots/dashboard.png)
 
 ## 6. AI-Assisted Development Experience
 
