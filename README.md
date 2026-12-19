@@ -71,55 +71,8 @@ The application follows a client-server architecture.
     │   └── package.json
     │
     └── README.md
-
-## 5. Installation and Setup
-
-### Prerequisites
-
-- Node.js and npm
-- MongoDB
-- Git
-- Visual Studio Code
-
-### Step 1: Clone the Repository
-
-    git clone https://github.com/payal-kadam/Trip-Management-System.git
-
-    cd Trip-Management-System
-
-### Step 2: Backend Setup
-
-    cd backend
-    npm install
-
-Create a `.env` file inside the backend folder and add:
-
-    JWT_SECRET=your_long_random_jwt_secret
-    SESSION_SECRET=your_long_random_session_secret
-
-Keep this file private. Never upload `.env` to GitHub.
-
-Start MongoDB locally. The application currently uses:
-
-    mongodb://127.0.0.1:27017/TripAppointment
-
-Start the backend:
-
-    node app.js
-
-### Step 3: Frontend Setup
-
-Open another terminal:
-
-    cd frontend
-    npm install
-    npm run dev
-
-Open the local frontend URL displayed by Vite, usually:
-
-    http://localhost:5173
-
-## 6. Application Screenshots
+    
+## 5. Application Screenshots
 
 Add screenshots of the following pages after running the application:
 
@@ -139,7 +92,7 @@ Example:
 
     ![Dashboard](screenshots/dashboard.png)
 
-## 7. AI-Assisted Development Experience
+## 6. AI-Assisted Development Experience
 
 AI assistance was used during development to understand the project structure, identify potential issues, improve validation, and strengthen backend configuration.
 
@@ -157,7 +110,7 @@ AI assistance was used during development to understand the project structure, i
 
 The changes were independently checked by reviewing the code, testing invalid phone number input, and checking that the backend environment file was ignored by Git.
 
-## 8. Testing
+## 7. Testing
 
 The following application workflows were checked during development:
 
@@ -167,16 +120,16 @@ The following application workflows were checked during development:
 - Invalid phone number validation.
 - Environment variable configuration.
 
-## 9. Known Limitations
+## 8. Known Limitations
 
 - The application currently uses a local MongoDB connection.
 - Deployment to a cloud hosting platform is not included.
 - Environment variables must be configured before starting the backend.
 
-## 10. Repository
+## 9. Repository
 
 GitHub: https://github.com/payal-kadam/Trip-Management-System
 
-## 11. Conclusion
+## 10. Conclusion
 
 The Trip Management System demonstrates the integration of React, Node.js, Express.js, and MongoDB to build a functional web application. It provides passenger management, authentication, and calendar functionality while following a structured client-server architecture.
