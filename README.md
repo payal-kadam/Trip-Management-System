@@ -86,8 +86,8 @@ Add screenshots of the following pages after running the application:
   
 ## Login Page
 <img width="1917" height="965" alt="image" src="https://github.com/user-attachments/assets/fe584ebd-e6c2-45d0-a447-bdfb6508940b" />
-## SignUp Page
 
+## SignUp Page
 <img width="1912" height="968" alt="image" src="https://github.com/user-attachments/assets/1b450898-8bab-4d47-8ac6-8690941e491e" />
 
 ## Home Page
